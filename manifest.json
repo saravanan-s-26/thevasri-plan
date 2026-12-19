@@ -1,0 +1,9 @@
+{
+  "name": "CBSE 12 Command Center · Cloud Planner",
+  "short_name": "CBSE 12 Cloud",
+  "description": "103-Day CBSE Class 12 Board Exam Command Center with Cross-Device Cloud Sync (Dec 19 – Mar 31)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#4F46E5"
+}
